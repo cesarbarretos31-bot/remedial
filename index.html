@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<body>
+
+    <header>
+        <h1>Universidad Tecnológica - Laboratorio IoT</h1>
+        <p>Plataforma Digital de Monitoreo Ambiental en Tiempo Real</p>
+    </header>
+
+    <div class="status-banner" id="statusBanner">
+        <span class="status-title">Estado General del Laboratorio:</span>
+        <span class="status-badge" id="statusText">Estable</span>
+    </div>
+
+    <div class="grid-container">
+        <div class="card temp">
+            <div class="card-title">Temperatura</div>
+            <div class="card-value"><span id="tempVal">24.5</span><span class="card-unit"> °C</span></div>
+            <div class="card-footer">Sensor: DHT22 (Temp)</div>
+        </div>
+
+        <div class="card hum">
+            <div class="card-title">Humedad Ambiental</div>
+            <div class="card-value"><span id="humVal">45</span><span class="card-unit"> %</span></div>
+            <div class="card-footer">Sensor: DHT22 (Hum)</div>
+        </div>
+
+        <div class="card air">
+            <div class="card-title">Calidad del Aire</div>
+            <div class="card-value"><span id="airVal">32</span><span class="card-unit"> ppm</span></div>
+            <div class="card-footer">Sensor: MQ-135</div>
+        </div>
+    </div>
+
+   
+</body>
+</html>
